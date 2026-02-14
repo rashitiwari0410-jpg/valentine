@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>At Twilight, It Was You</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom, #f6c1cc, #f4e6d4);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Overlay Modal */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(246, 193, 204, 0.96);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      transition: opacity 0.8s ease;
+    }
+
+    .overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .modal {
+      text-align: center;
+      max-width: 420px;
+      padding: 40px;
+      background: #fff5ef;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .modal p {
+      font-size: 1.05rem;
+      color: #5c3b3b;
+      margin-bottom: 25px;
+    }
+
+    .modal button {
+      padding: 10px 28px;
+      border: none;
+      border-radius: 25px;
+      background: #d97b8a;
+      color: white;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .modal button:hover {
+      background: #c86a79;
+    }
+
+    /* Page 1 */
+    .content {
+      opacity: 0;
+      transition: opacity 2s ease;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .content.visible {
+      opacity: 1;
+    }
+
+    .opening {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: #4a2f2f;
+      max-width: 700px;
+      line-height: 1.6;
+      margin-bottom: 35px;
+    }
+
+    /* Buttons */
+    .next-btn {
+      padding: 12px 32px;
+      border: none;
+      border-radius: 25px;
+      background: #d97b8a;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-top: 35px;
+    }
+
+    .next-btn:hover {
+      background: #c86a79;
+    }
+
+    .hidden-btn {
+      display: none;
+    }
+
+    /* Story Pages */
+    .story-page {
+      display: none;
+      min-height: 100vh;
+      overflow-y: auto;
+      padding: 70px 25px;
+      box-sizing: border-box;
+    }
+
+    .story-page.visible {
+      display: block;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      background: rgba(255, 245, 239, 0.95);
+      padding: 50px;
+      border-radius: 18px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      color: #4a2f2f;
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #5c3b3b;
+      white-space: pre-line;
+    }
+
+    iframe {
+      margin-top: 30px;
+      border-radius: 12px;
+    }
+
+    /* ✅ Kisses Background Page */
+    .kisses-page {
+      background: url("wallpaper kiss.jfif.jfif") no-repeat center center;
+      background-size: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- AUDIO -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- OVERLAY -->
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <p id="modalText">
+        Before you go any further—<br>
+        put on your headphones.<br><br>
+        This is meant to be heard, not just read.
+      </p>
+      <button id="modalBtn">Okay</button>
+    </div>
+  </div>
+
+  <!-- PAGE 1 -->
+  <div class="content" id="content">
+    <div class="opening">
+      “I've always loved the sky at twilight—when the world slows, colours soften, and everything feels possible.
+      Loving you feels like that.”
+    </div>
+
+    <button class="next-btn hidden-btn" id="keepReadingBtn">
+      Keep Reading →
+    </button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="story-page" id="page2">
+    <div class="container">
+      <h1>How It Started</h1>
+      <p>
+I usually don’t accept follow requests from strangers. I never have.
+But that evening, a name appeared—and a bio written in French. That was enough to make me pause.
+
+He said hi. We talked. Slowly at first, then with an ease that surprised us both. Small talk turned into honesty—about where we were in life, about things we usually don’t share so quickly.
+
+Soon, conversations slipped into calls. The kind that began after his day ended and forgot how to stop. One night, somewhere between interruptions and unsent thoughts, he asked me something that made my heart hesitate.
+
+I didn’t say yes immediately. I needed time. I asked questions. I doubted. And when the clock crossed midnight—when the 14th quietly became the 15th—I finally said yes.
+
+But love didn’t arrive all at once.
+
+The next day, I sat in my maths exam, numbers in front of me, his thoughts everywhere else. It took the whole day to sink in—to understand that something had shifted, that I was stepping into something new.
+
+And then, on the 16th, it became real. Not dramatic. Just certain.
+
+It was unexpected for both of us. But somehow, it felt right. And looking back now, I know that quiet yes—spread across late nights, doubts, and ordinary days—was one of the most beautiful decisions I’ve ever made.
+
+      <button class="next-btn" id="sinkInBtn">
+        Let This Sink In →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="story-page" id="page3">
+    <div class="container">
+      <h1>What Distance Taught Me</h1>
+      <p>
+Distance taught me patience.
+
+It taught me how presence isn’t always physical—
+sometimes it’s staying,
+choosing,
+showing up in the ways you can.
+
+It taught me that love doesn’t fade when it waits.
+
+And most importantly,
+it taught me that missing someone
+can coexist with feeling secure.
+
+That’s what you gave me—
+not perfection,
+but certainty.
+
+      </p>
+
+      <button class="next-btn" id="slowBtn">
+        Read This Slowly →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="story-page" id="page4">
+    <div class="container">
+      <h1>The Valentine’s Letter</h1>
+      <p>
+I still think about how unexpected this was.
+How quietly you entered my life, without announcements or grand plans—
+and somehow stayed.
+
+Loving you wasn’t something I prepared for.
+It didn’t arrive with certainty or confidence.
+It arrived with questions, pauses, doubts I was honest about—
+and a feeling I couldn’t ignore, no matter how hard I tried to reason with it.
+
+There are moments when I look back at the beginning
+and smile at how simple it all was.
+Just conversations.
+Just curiosity.
+Just two people talking a little longer than they meant to.
+
+And then suddenly, you mattered.
+
+There are days when distance feels heavy—
+when I wish I could sit beside you instead of hearing your voice through a screen,
+when I wish time zones and schedules and miles didn’t exist.
+But even then, there’s something steady underneath it all.
+Something reassuring.
+Something that reminds me that love doesn’t disappear just because it waits.
+
+We don’t always get it right.
+We argue.
+We clash.
+We have our kalesh moments where emotions run ahead of patience.
+But even then, somewhere beneath the noise,
+there’s still you and me—
+choosing to come back,
+choosing to stay,
+hoping that at the end of it all,
+it will still be us.
+
+What I love about us is that it never felt rushed.
+It felt chosen.
+Every call, every conversation, every decision to stay—
+it felt intentional.
+
+You make me feel safe in ways that aren’t loud.
+You make space for my overthinking,
+my silences,
+my intensity.
+You never make me feel like I have to shrink myself to be loved.
+
+And I don’t know exactly where the future will take us—
+I don’t know how long the distance will last,
+or what shape our lives will take years from now—
+but I know this:
+I want to grow into it with you.
+
+With honesty when things feel complicated.
+With patience when things feel slow.
+With a kind of love that isn’t perfect,
+but real, steady, and deeply felt.
+
+This is my Valentine to you.
+Not dramatic.
+Not performative.
+Just sincere.
+
+Just me, choosing you—
+and meaning it.
+      </p>
+
+      <button class="next-btn" id="oneMoreBtn">
+        One More Thing →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 5 -->
+  <div class="story-page" id="page5">
+    <div class="container">
+      <h1>Us, In every universe</h1>
+
+      <iframe
+        src="https://open.spotify.com/embed/playlist/2i34APnUB8fECsOKCpRAFL?utm_source=generator&theme=0"
+        width="100%"
+        height="380"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
+
+      <button class="next-btn" id="moreBtn">
+        there’s more →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 6 -->
+  <div class="story-page" id="page6">
+    <div class="container">
+      <h1>A Quiet Promise</h1>
+      <p>
+I don’t promise that we won’t fight.
+We probably will.
+We’re both too real, too opinionated, too human for that.
+
+But I promise that even after the noise,
+after the misunderstandings,
+after the moments where emotions get louder than patience—
+I’ll still choose to come back.
+
+I promise to listen,
+even when it’s uncomfortable.
+To grow,
+even when it’s slow.
+
+I promise to not give up
+just because things feel heavy sometimes.
+
+Distance may test us.
+Life may change us.
+But I promise to keep choosing us—
+not perfectly,
+but honestly.
+
+No matter how many kalesh we create along the way, I hope—truly, stubbornly—that at the end of it all, it’s still us.
+Not because it was easy,
+but because we decided it was worth it.
+
+This is my promise.
+Quiet.
+Intentional.
+And real.
+      </p>
+
+      <button class="next-btn" id="wildBtn">
+        there’s more →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 7 -->
+  <div class="story-page kisses-page" id="page7">
+    <div class="container">
+      <h1>Where My Midnight Imagination Meets YOU</h1>
+
+      <p>
+Doing it under the stars in a beach curtain canopy.
+in front of the eiffel tower (ofc in a room with the view of it).
+Doing it raw on the mountains. 
+Post fight sex with lust and aggression.
+On the kitchen counter.
+While taking shower together.
+in the pool.
+Kissing under streetlight on a secluded lane.
+while getting drenched in rain.
+Using icecubes iykyk
+AND MANY MORE
+      </p>
+
+      <button class="next-btn" id="lastBtn">
+        Last →
+      </button>
+    </div>
+  </div>
+
+  <!-- PAGE 8 -->
+  <div class="story-page" id="page8">
+    <div class="container">
+      <h1>At The End</h1>
+
+      <p>
+This isn’t the end.
+It’s just a pause—
+a soft place to rest everything we’ve felt so far.
+
+Whatever comes next,
+I hope it finds us still choosing each other,
+even on the days when love isn’t loud,
+only steady.
+
+Always finding our way back.
+~made with love, on a quiet night
+
+Happy Valentine's Day, Mr. French
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const modalText = document.getElementById("modalText");
+    const modalBtn = document.getElementById("modalBtn");
+    const overlay = document.getElementById("overlay");
+    const music = document.getElementById("bgMusic");
+
+    const content = document.getElementById("content");
+    const keepReadingBtn = document.getElementById("keepReadingBtn");
+
+    const page2 = document.getElementById("page2");
+    const sinkInBtn = document.getElementById("sinkInBtn");
+
+    const page3 = document.getElementById("page3");
+    const slowBtn = document.getElementById("slowBtn");
+
+    const page4 = document.getElementById("page4");
+    const oneMoreBtn = document.getElementById("oneMoreBtn");
+
+    const page5 = document.getElementById("page5");
+    const moreBtn = document.getElementById("moreBtn");
+
+    const page6 = document.getElementById("page6");
+    const wildBtn = document.getElementById("wildBtn");
+
+    const page7 = document.getElementById("page7");
+    const lastBtn = document.getElementById("lastBtn");
+
+    const page8 = document.getElementById("page8");
+
+    let step = 0;
+
+    modalBtn.addEventListener("click", () => {
+      if (step === 0) {
+        modalText.innerHTML = `
+          Did you really put them on?<br><br>
+          No cheating.<br>
+          Go on—quick.
+        `;
+        step++;
+      } else {
+        overlay.classList.add("hidden");
+
+        music.volume = 0.6;
+        music.play().catch(() => {});
+
+        content.classList.add("visible");
+
+        setTimeout(() => {
+          keepReadingBtn.classList.remove("hidden-btn");
+        }, 2500);
+      }
+    });
+
+    keepReadingBtn.addEventListener("click", () => {
+      content.style.display = "none";
+      page2.classList.add("visible");
+    });
+
+    sinkInBtn.addEventListener("click", () => {
+      page2.classList.remove("visible");
+      page3.classList.add("visible");
+    });
+
+    slowBtn.addEventListener("click", () => {
+      page3.classList.remove("visible");
+      page4.classList.add("visible");
+    });
+
+    oneMoreBtn.addEventListener("click", () => {
+      page4.classList.remove("visible");
+      page5.classList.add("visible");
+    });
+
+    moreBtn.addEventListener("click", () => {
+      page5.classList.remove("visible");
+      page6.classList.add("visible");
+    });
+
+    wildBtn.addEventListener("click", () => {
+      page6.classList.remove("visible");
+      page7.classList.add("visible");
+    });
+
+    lastBtn.addEventListener("click", () => {
+      page7.classList.remove("visible");
+      page8.classList.add("visible");
+    });
+  </script>
+
+</body>
+</html>
